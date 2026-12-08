@@ -1,6 +1,6 @@
-# TurboWarp Packager
+# KTWNumberMod Packager
 
-https://packager.turbowarp.org/
+https:/ktwnumbermod.github.io/KTWNumberMod-Packager/
 
 Converts Scratch projects into HTML files, zip archives, or executable programs for Windows, macOS, and Linux.
 
