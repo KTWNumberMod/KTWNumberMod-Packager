@@ -61,7 +61,7 @@
     "scratch-storage": "git+https://github.com/PenguinMod/PenguinMod-Storage.git#develop",
     "scratch-svg-renderer": "git+https://github.com/TurboWarp/scratch-svg-renderer.git#develop",
     "scratch-vm": "git+https://github.com/KTWNumberMod/KTWNumberMod-Vm.git#develop",
-    "style-loader": "^2.0.0",
+    "style-loader": "^2.0.2",
     "svelte": "^3.44.3",
     "svelte-loader": "^3.1.2",
     "url-loader": "^4.1.1",
