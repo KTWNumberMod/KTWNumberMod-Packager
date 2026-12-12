@@ -30,8 +30,8 @@ If this is set to an empty string, the link is removed.
 */
 
 module.exports = {
-  APP_NAME: 'Snail IDE Packager',
-  WEBSITE: 'https://snail-ide.js.org/Snail-IDE-Packager/',
+  APP_NAME: 'KTWNumberMod Packager',
+  WEBSITE: 'https://ktwnumbermod.github.io/KTWNumberMod-Packager/',
   COPYRIGHT_NOTICE: `Copyright (C) 2023 - 2024 Nolan Simpson
 
 Licensed under the Apache License, Version 2.0 (the "License");
@@ -46,14 +46,14 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.`,
   ACCENT_COLOR: '#00c3ff',
-  SOURCE_CODE: 'https://github.com/Snail-IDE/Snail-IDE-Packager',
+  SOURCE_CODE: 'https://github.com/KTWNumberMod/KTWNumberMod-Packager',
   FEEDBACK_PRIMARY: {
     name: 'Lead Developer Scratch Page',
-    link: 'https://scratch.mit.edu/users/Mr_rudy/'
+    link: 'https://scratch.mit.edu/users/Keyethewizard44/'
   },
   FEEDBACK_SECONDARY: {
     name: 'GitHub',
-    link: 'https://github.com/Snail-IDE/Snail-IDE-Packager/issues'
+    link: 'https://github.com/KTWNumberMod/KTWNumberMod-Packager/issues'
   },
   DONATE: 'https://penguinmod.com/donate',
   PRIVACY_POLICY: 'https://turbowarp.org/privacy.html',
